@@ -10,11 +10,46 @@
     <div class="header">
         <div class="navbar">
             <ul>
-                <li>Home</li>
-                <li>Favourite</li>
-                <li>Interests</li>
+                <li  onclick="showSection('home')">Home</li>
+                <li onclick="showSection('fav')">Favourite</li>
+                <li onclick="showSection('interests')">Interests</li>
+                
             </ul>
         </div>
     </div>
+
+
+      <div id="home" class="content active">
+    <h2>Welcome Home 🏠</h2>
+    <p>This is the home section content.</p>
+  </div>
+
+  <div id="fav" class="content">
+    <h2>My Favourites 💻</h2>
+    <p>These are my favourite things.</p>
+  </div>
+
+  <div id="interests" class="content">
+    <h2>My Interests 🌍</h2>
+    <p>I love learning new technologies and staying active.</p>
+  </div>
+
+
+   <footer id="contact" class="footer">
+    <h2>Contact Me</h2>
+    <p>📧 Email:
+      <a href="mailto:ambintwanabasu77-ai@github.com">ambintwanabasu77-ai@github.com</a>
+    </p>
+    <p>🌐 GitHub:
+      <a href="https://github.com/ambintwanabasu77-ai" target="_blank">ambintwanabasu77-ai</a>
+    </p>
+    <p>&copy; 2025 Ambin Twanabasu. All rights reserved.</p>
+  </footer>
+
+
+<script src="script.js"></script>
+
+
+
 </body>
 </html>

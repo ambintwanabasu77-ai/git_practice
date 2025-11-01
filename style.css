@@ -1,23 +1,58 @@
 * {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
+/* Navbar */
 .navbar {
-    width: 100%;
-    background-color: black;
-    color: white;
-  
+  background-color: black;
+  padding: 15px 0;
+  text-align: center;
+  background-attachment: fixed;
 }
 
-ul {
-    list-style: none;
-    text-align: center;
+.navbar ul {
+  list-style: none;
 }
 
-li {
-    display: inline-block;
-   margin:20px;
-   padding:12px;
-    font-size: 18px;
+.navbar li {
+  display: inline-block;
+  margin:8px;
+  padding:8px;
+  color: white;
+  cursor: pointer;
+}
+
+.navbar li:hover {
+  color: orange;
+}
+
+/* Sections */
+.content {
+  display: none;
+  text-align: center;
+  padding: 50px 15%;
+}
+
+.active {
+  display: block;
+}
+
+/* Footer */
+.footer {
+  background-color: black;
+  color: white;
+  padding: 30px 10%;
+ text-align: center;
+}
+
+.footer a {
+  color: orange;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
 }
