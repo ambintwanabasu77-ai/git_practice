@@ -5,6 +5,9 @@
   font-family: Arial, sans-serif;
 }
 
+.container{
+    height:58vh;
+}
 /* Navbar */
 .navbar {
   background-color: black;
